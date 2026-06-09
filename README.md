@@ -142,3 +142,72 @@ body{
 
 </body>
 </html>
+.booking{
+    background:#ffffff;
+    padding:60px 20px;
+    text-align:center;
+}
+
+.booking h2{
+    margin-bottom:20px;
+    color:#22313f;
+}
+
+.booking form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.booking input,
+.booking select,
+.booking textarea{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:1rem;
+}
+
+.booking button{
+    background:#22313f;
+    color:white;
+    padding:12px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:1rem;
+}
+
+.booking button:hover{
+    background:#a8b9b0;
+    color:#000;
+}
+<section class="booking">
+    <h2>Book an Appointment</h2>
+
+    <form action="https://formspree.io/f/xwpkqvld" method="POST">
+
+        <input type="text" name="name" placeholder="Full Name" required>
+
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+
+        <input type="email" name="email" placeholder="Email Address" required>
+
+        <select name="treatment" required>
+            <option value="">Select Treatment</option>
+            <option value="Facial Treatments">Facial Treatments</option>
+            <option value="Body Treatments">Body Treatments</option>
+            <option value="Wellness Treatments">Wellness Treatments</option>
+            <option value="Aesthetic Treatments">Aesthetic Treatments</option>
+        </select>
+
+        <input type="date" name="date" required>
+
+        <textarea name="message" placeholder="Extra notes (optional)"></textarea>
+
+        <button type="submit">Book Appointment</button>
+
+    </form>
+</section>
